@@ -1,0 +1,43 @@
+Order_ID,Customer_Name,Gender,Age,City,State,Product_Category,Product_Name,Quantity,Unit_Price,Discount,Total_Sales,Profit,Payment_Method,Order_Status,Rating
+O001,Aarav,Male,,,Delhi,Fashion,Shoes,1,1200,0,1200.0,240.0,Net Banking,Pending,3
+O002,Anu,Female,22,Pune,Delhi,Electronics,Phone,1,2500,15,2125.0,425.0,Cash,Cancelled,
+O003,Rahul,Male,22,Delhi,Karnataka,Electronics,Phone,1,500,0,500.0,100.0,Net Banking,Delivered,
+O004,Priya,Female,32,Bengaluru,Karnataka,Fashion,Jeans,4,5000,5,19000.0,3800.0,Net Banking,Returned,2
+O005,Kiran,Male,30,Hyderabad,Tamil Nadu,Books,Dictionary,1,800,,800,160.0,Net Banking,Cancelled,4
+O006,Sneha,Female,22,Delhi,Karnataka,Home,Sofa,4,5000,15,17000.0,3400.0,Net Banking,Pending,3
+O007,Arjun,Male,24,,Karnataka,Home,Sofa,3,500,15,1275.0,,Net Banking,Returned,5
+O008,Divya,Female,35,Pune,Karnataka,Electronics,Phone,1,1200,,1200,240.0,Card,Cancelled,2
+O009,Ravi,Male,32,,Maharashtra,Fashion,Shoes,5,800,15,3400.0,680.0,Cash,Pending,4
+O010,Pooja,Female,26,Mumbai,Maharashtra,Sports,Racket,1,2500,,2500,500.0,Card,Pending,2
+O011,Vijay,Male,35,Delhi,Tamil Nadu,Books,Notebook,5,5000,5,23750.0,4750.0,Net Banking,Returned,2
+O012,Meena,Female,,Mumbai,Telangana,Sports,Racket,5,5000,10,22500.0,4500.0,Card,Cancelled,
+O013,Suresh,Male,22,,Telangana,Sports,Bat,1,5000,10,4500.0,900.0,UPI,Delivered,5
+O014,Neha,Female,26,Chennai,Tamil Nadu,Electronics,Phone,2,1200,0,2400.0,480.0,UPI,Cancelled,3
+O015,Ajay,Male,30,Delhi,Tamil Nadu,Home,Sofa,2,12000,10,21600.0,4320.0,Net Banking,Pending,2
+O016,Kavya,Female,28,Chennai,Telangana,Electronics,Phone,4,1200,15,4080.0,816.0,Cash,Cancelled,
+O017,Rohan,Male,26,Hyderabad,Karnataka,Books,Novel,2,500,15,850.0,170.0,Net Banking,Pending,
+O018,Asha,Female,22,Delhi,Maharashtra,Fashion,Shoes,5,2500,5,11875.0,2375.0,Cash,Pending,2
+O019,Manoj,Male,24,,Telangana,Home,Chair,2,500,10,900.0,,Cash,Returned,3
+O020,Nisha,Female,22,Mumbai,Karnataka,Books,Dictionary,3,800,0,2400.0,480.0,Net Banking,Cancelled,
+O021,Varun,Male,24,Bengaluru,Maharashtra,Sports,Bat,4,800,10,2880.0,576.0,Net Banking,Cancelled,5
+O022,Deepa,Female,,Hyderabad,Tamil Nadu,Electronics,Tablet,4,1200,20,3840.0,768.0,Net Banking,Returned,2
+O023,Akash,Male,32,Delhi,Karnataka,Fashion,Shirt,3,5000,5,14250.0,2850.0,Cash,Delivered,5
+O024,Keerthi,Female,28,Hyderabad,Telangana,Sports,Football,5,2500,20,10000.0,2000.0,UPI,Cancelled,3
+O025,Sai,Male,30,Chennai,Tamil Nadu,Fashion,Shoes,2,1200,10,2160.0,432.0,Cash,Delivered,4
+O026,Harsha,Female,24,Chennai,Telangana,Fashion,Shoes,4,800,20,2560.0,512.0,Net Banking,Delivered,5
+O027,Nikhil,Male,35,Hyderabad,Maharashtra,Fashion,Shirt,3,500,20,1200.0,240.0,Card,Delivered,4
+O028,Lavanya,Female,,Chennai,Telangana,Home,Table,5,5000,0,25000.0,5000.0,UPI,Returned,2
+O029,Teja,Male,24,,Telangana,Sports,Racket,1,500,15,425.0,85.0,Card,Cancelled,
+O030,Bhavana,Female,28,Bengaluru,Telangana,Books,Novel,1,2500,5,2375.0,475.0,Net Banking,Pending,
+O031,Praveen,Male,32,Hyderabad,Karnataka,Home,Sofa,3,12000,15,30600.0,6120.0,Cash,Delivered,2
+O032,Rakesh,Female,35,Chennai,Delhi,Electronics,Phone,5,1200,15,5100.0,1020.0,UPI,Delivered,4
+O033,Sonia,Male,,Pune,Tamil Nadu,Sports,Football,1,1200,5,1140.0,228.0,Cash,Cancelled,
+O034,Vamsi,Female,24,,Tamil Nadu,Fashion,Jeans,2,800,10,1440.0,288.0,UPI,Pending,2
+O035,Likitha,Male,30,Hyderabad,Tamil Nadu,Sports,Racket,3,800,15,2040.0,408.0,Card,Returned,
+O036,Charan,Female,24,Bengaluru,Karnataka,Home,Chair,3,500,20,1200.0,240.0,UPI,Cancelled,5
+O037,Madhu,Male,24,Hyderabad,Telangana,Electronics,Phone,5,500,,2500,500.0,Cash,Returned,5
+O038,Anitha,Female,24,Mumbai,Karnataka,Books,Novel,1,5000,10,4500.0,900.0,Card,Cancelled,3
+O039,Karthik,Male,30,Bengaluru,Karnataka,Home,Table,1,12000,20,9600.0,1920.0,Card,Delivered,4
+O040,Swathi,Female,28,Bengaluru,Tamil Nadu,Sports,Racket,5,12000,,60000,12000.0,Net Banking,Cancelled,2
+O005,Kiran,Male,30,Hyderabad,Tamil Nadu,Books,Dictionary,1,800,,800,160.0,Net Banking,Cancelled,4
+O010,Pooja,Female,26,Mumbai,Maharashtra,Sports,Racket,1,2500,,2500,500.0,Card,Pending,2
